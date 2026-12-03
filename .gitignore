@@ -1,0 +1,24 @@
+# Build output
+out/
+*.class
+
+# Reports (kept out of the repository)
+REPORT.md
+Report_*.docx
+Report_*.pdf
+*.docx
+*.pdf
+~$*
+
+# Extra local result folders (the main results/ folder is committed)
+results-quick/
+results-previous/
+results-run.log
+
+# Editors / OS
+.vscode/
+.idea/
+*.iml
+Thumbs.db
+.DS_Store
+__pycache__/
